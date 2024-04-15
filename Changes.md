@@ -1,4 +1,7 @@
-# Build 2.0.0 - Latest
+# Build 2.0.1 - Latest
+### Changes
+- Fixed Sidebar and video section time code background not being dark.
+# Build 2.0.0
 ### Changes
 - Added Online/Offline support.
 - Added SVG page logo.
