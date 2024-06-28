@@ -1,4 +1,19 @@
-# Build 2.0.1 - Latest
+# Build 2.1.1 - Latest
+### Changes
+- Replaced the myThumbnail.jpg image.
+- Refactored several files.
+- Updated readme.md
+- Updated version number on the launcher page.
+
+# Build 2.1.0
+### Added
+- Added src/tube_helper_light_youtube_site.html
+### Changes
+- Changed the dark_theme.css and light_theme.css file.
+- Updated the sidebar in the src/tube_helper_dark_video_player.html file.
+- Updated the sidebar in the src/tube_helper_light_channels.html file.
+
+# Build 2.0.1
 ### Changes
 - Fixed Sidebar and video section time code background not being dark.
 # Build 2.0.0
